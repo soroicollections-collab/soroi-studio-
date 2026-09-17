@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/* Soroi Collection shared "Bush / Safari" earth palette — see
+   src/data/soroi/design-rules.md (used by Amboseli, Mara Bush Camp, Private
+   Wing, Luxury Migration Camp, Lions Bluff, Leopards Lair, Cheetah Tented
+   Camp, Larsens Camp and Samburu Lodge). Diani's teal/cream palette is
+   property-specific and not used here since LMOLE spans the whole portfolio. */
+:root {
+  --background: #fbf8f4;
+  --foreground: #2c2c2c;
+
+  --color-parchment: #fbf8f4;
+  --color-parchment-mid: #f3eadf;
+  --color-parchment-line: #d4c9b8;
+  --color-parchment-dark: #ccc6b5;
+  --color-ink: #2c2c2c;
+  --color-ink-mid: #4a4035;
+  --color-taupe: #766553;
+  --color-bronze: #c4a265;
+  --color-tsavo-earth: #3d2b1f;
+  --color-mara-gold: #8b6914;
+  --color-terracotta: #bf8363;
+  --color-olive-gold: #c0ad5b;
+  --color-burgundy: #790d0d;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-parchment: var(--color-parchment);
+  --color-parchment-mid: var(--color-parchment-mid);
+  --color-parchment-line: var(--color-parchment-line);
+  --color-parchment-dark: var(--color-parchment-dark);
+  --color-ink: var(--color-ink);
+  --color-ink-mid: var(--color-ink-mid);
+  --color-taupe: var(--color-taupe);
+  --color-bronze: var(--color-bronze);
+  --color-tsavo-earth: var(--color-tsavo-earth);
+  --color-mara-gold: var(--color-mara-gold);
+  --color-terracotta: var(--color-terracotta);
+  --color-olive-gold: var(--color-olive-gold);
+  --color-burgundy: var(--color-burgundy);
+  --font-sans: var(--font-poppins);
+  --font-display: var(--font-cinzel);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #2c2c2c;
+    --foreground: #fbf8f4;
+    --color-parchment-mid: #3d2b1f;
+    --color-parchment-line: #766553;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}

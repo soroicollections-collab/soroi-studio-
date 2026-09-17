@@ -1,0 +1,174 @@
+{
+  "property": "mara-bush-camp",
+  "propertyName": "Soroi Mara Bush Camp",
+  "location": "Olare Orok River, Maasai Mara National Reserve, Kenya",
+  "contact": "+ 254 700 141736 · reservations@soroi.com · www.soroi.com",
+  "brand": {
+    "fonts": {
+      "display": "Cinzel",
+      "body": "Poppins"
+    },
+    "colors": {
+      "parchment": "#F0EBE3",
+      "parchmentMid": "#E8E0D5",
+      "parchmentLine": "#D4C9B8",
+      "parchmentDark": "#B8AA96",
+      "ink": "#2C2C2C",
+      "inkMid": "#4A4035",
+      "taupe": "#766553",
+      "bronze": "#C4A265",
+      "tsavoEarth": "#3D2B1F",
+      "maraGold": "#8B6914",
+      "terracotta": "#C08361",
+      "oliveGold": "#C0AD5B",
+      "deepBurgundy": "#790D0D"
+    },
+    "source": "data/rules/design-rules.md — confirmed 2026-09-03"
+  },
+  "coverImage": "images/cover/cover-hero.jpg",
+  "dividerImage": "images/cover/divider-campfire.jpg",
+  "dividerPosition": "center 42%",
+  "logo": "images/cover/mara-bush-camp-logo.png",
+  "layoutMap": "images/cover/layout-map.png",
+  "note": "[Unverified] A second, more recent factsheet export shows a different property-layout numbering than the version used below, and omits the 4 Bush Wing Tents entirely — confirm the correct layout with Yasin before treating either as final guest-facing collateral. [Inference] Bush Wing Tent unit numbers are not stated in any source document; the 'Bush Wing 1–4' labels below are placeholders for wayfinding only. [Unverified] The Soroi Media Portal API was unreachable for every property tested during this build — photography here was sourced from Assets/Media as a fallback and has not been cross-checked against the Portal's tagging.",
+  "accessibilityNote": "[Unverified] The factsheet states only that 'Wheelchair Access' is 'Possible with assistance in certain cases' across the property as a whole — neither source document names a specific wheelchair-accessible unit or room type, unlike Soroi Amboseli. Confirm which unit(s), if any, are formally accessible with Yasin before making any specific accessibility claim in guest-facing copy.",
+  "glanceColumns": [
+    "Type",
+    "Units",
+    "Bed Configuration",
+    "Sleeps",
+    "Key Features"
+  ],
+  "roomTypes": [
+    {
+      "slug": "triple-tent",
+      "name": "River Facing Triple Tent",
+      "unitCount": 10,
+      "unitNames": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "unitNumbers": "3–12",
+      "sleeps": "up to 3 (king-size bed + single bed)",
+      "bedConfig": "1 king-size bed & 1 single bed",
+      "about": "The camp's core accommodation — 10 River Facing Triple Tents built on raised timber decking beneath the camp's forest canopy, each opening onto the Olare Orok River. Every tent pairs a king-size bed with a single bed, giving flexibility for two adults plus a child, or three guests travelling together. The en-suite bathroom carries organic bathroom amenities and a 24-hour hot and cold shower, and a private verandah with outdoor seating looks out toward the river below. A writing desk and wardrobe complete the tent, and — like the rest of camp — power and Wi-Fi run on a 24-hour solar system. [Unverified] These units are labelled 'Safari Tents' in the camp's shorter factsheet table and 'River Facing Triple Tents' in its more detailed 2025 brochure; this guide uses the latter, more descriptive name.",
+      "features": [
+        "1 king-size bed & 1 single bed",
+        "En-suite bathroom with indoor shower",
+        "Organic bathroom amenities",
+        "Hot & cold shower, 24 hrs",
+        "24-hour solar power",
+        "Writing desk & wardrobe",
+        "Wi-Fi",
+        "Private verandah with outdoor seating"
+      ],
+      "photos": [
+        {
+          "src": "images/triple-tent/tent-01-exterior.jpg",
+          "alt": "River Facing Triple Tent — exterior at dusk, forest setting"
+        },
+        {
+          "src": "images/triple-tent/tent-02-interior.jpg",
+          "alt": "River Facing Triple Tent — king and single beds under mosquito netting"
+        },
+        {
+          "src": "images/triple-tent/tent-03-bathroom.jpg",
+          "alt": "River Facing Triple Tent — en-suite bathroom vanity"
+        },
+        {
+          "src": "images/triple-tent/tent-04-beds.jpg",
+          "alt": "River Facing Triple Tent — twin bed detail"
+        },
+        {
+          "src": "images/triple-tent/tent-05-service.jpg",
+          "alt": "River Facing Triple Tent — evening service on the verandah"
+        },
+        {
+          "src": "images/triple-tent/tent-06-verandah.jpg",
+          "alt": "River Facing Triple Tent — private verandah over the Olare Orok River"
+        }
+      ]
+    },
+    {
+      "slug": "family-tent",
+      "name": "River Facing Family Tent",
+      "unitCount": 2,
+      "unitNames": [
+        "1",
+        "2"
+      ],
+      "unitNumbers": "1–2",
+      "sleeps": "up to 4 (king-size bed + 2 single beds)",
+      "bedConfig": "1 king-size bed & 2 single beds, one shared en-suite bathroom",
+      "about": "Two River Facing Family Tents (Units 1–2), built for families travelling together: a king-size bed plus two single beds share one en-suite bathroom, with the same organic bathroom amenities and 24-hour hot and cold shower found throughout camp. A private verandah overlooks the Olare Orok River, and a wardrobe and writing desk are provided. As with every unit at Soroi Mara Bush Camp, power and Wi-Fi run on a 24-hour solar system.",
+      "features": [
+        "1 king-size bed & 2 single beds",
+        "One shared en-suite bathroom",
+        "Organic bathroom amenities",
+        "Hot & cold shower, 24 hrs",
+        "24-hour solar power",
+        "Wardrobe & writing desk",
+        "Wi-Fi",
+        "Private verandah overlooking the river"
+      ],
+      "photos": [
+        {
+          "src": "images/family-tent/family-01-verandah.jpg",
+          "alt": "River Facing Family Tent — shared verandah seating area"
+        },
+        {
+          "src": "images/family-tent/family-02-beds.jpg",
+          "alt": "River Facing Family Tent — king bed with two single beds"
+        },
+        {
+          "src": "images/family-tent/family-03-terrace-view.jpg",
+          "alt": "River Facing Family Tent — view from the deck"
+        },
+        {
+          "src": "images/family-tent/family-04-interior.jpg",
+          "alt": "River Facing Family Tent — interior detail"
+        }
+      ]
+    },
+    {
+      "slug": "bush-wing-tent",
+      "name": "Bush Wing Tent",
+      "unitCount": 4,
+      "unitNames": [
+        "Bush Wing 1",
+        "Bush Wing 2",
+        "Bush Wing 3",
+        "Bush Wing 4"
+      ],
+      "unitNumbers": "not numbered in source documents [Inference]",
+      "sleeps": "up to 3 (queen-size bed + single bed) [Unverified bed size — see About This Room]",
+      "bedConfig": "1 queen-size bed & 1 single bed [Unverified — an earlier factsheet lists this as a double bed instead of queen]",
+      "about": "Four simpler Bush Wing Tents complete the camp — historically used as tour-leader/guide accommodation, and the camp's most accessibly priced category. Each pairs a queen-size bed [Unverified — see note below on a bed-size discrepancy between source documents] with a single bed under mosquito netting, with an en-suite bathroom, hot and cold shower, and a large verandah with deck chairs. Electricity is supplied at 240V alongside the camp's 24-hour solar power, and Wi-Fi is complimentary throughout. [Pending] No dedicated photography for this room type could be located on the Assets/Media drive — the photo spread for this category uses general camp/public-area imagery as a placeholder until Bush Wing-specific photography is commissioned.",
+      "features": [
+        "1 queen-size bed & 1 single bed [Unverified bed size — see About This Room]",
+        "En-suite bathroom, hot & cold shower",
+        "Mosquito netting",
+        "24-hour solar power",
+        "Electricity (240V)",
+        "Writing desk & wardrobe",
+        "24-hour complimentary Wi-Fi",
+        "Large verandah with deck chairs"
+      ],
+      "photos": []
+    }
+  ],
+  "sources": [
+    "Soroi Mara Bush Camp Fact sheet_.pdf (Assets/Documents /Soroi Mara Bush Camp/)",
+    "_Soroi Mara Bush Camp + FACTSHEET 2025 (6).pdf (Assets/Documents /Soroi Mara Bush Camp/)",
+    "data/rules/design-rules.md",
+    "CLAUDE.md — Full Property Portfolio section"
+  ]
+}

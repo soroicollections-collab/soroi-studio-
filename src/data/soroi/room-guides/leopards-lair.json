@@ -1,0 +1,103 @@
+{
+  "property": "leopards-lair",
+  "propertyName": "Soroi Leopards Lair",
+  "location": "Lumo Conservancy, Tsavo, Kenya",
+  "contact": "+ 254 754 351 908 · reservations@soroi.com · www.soroi.com",
+
+  "brand": {
+    "fonts": { "display": "Cinzel", "body": "Poppins" },
+    "colors": {
+      "parchment": "#F0EBE3",
+      "parchmentMid": "#E8E0D5",
+      "parchmentLine": "#D4C9B8",
+      "parchmentDark": "#B8AA96",
+      "ink": "#2C2C2C",
+      "taupe": "#766553",
+      "bronze": "#C4A265",
+      "tsavoEarth": "#3D2B1F",
+      "maraGold": "#8B6914",
+      "terracotta": "#C08361",
+      "oliveGold": "#C0AD5B",
+      "deepBurgundy": "#790D0D"
+    },
+    "source": "data/rules/design-rules.md — confirmed 2026-09-03"
+  },
+
+  "coverImage": "images/cover/cover-hero.jpg",
+  "dividerImage": "images/cover/divider-sunset.jpg",
+  "dividerPosition": "50% 55%",
+  "logo": "images/cover/leopards-lair-logo.png",
+  "layoutMap": "images/cover/layout-map.png",
+
+  "note": "[Unverified] The property layout map above shows five numbered Rustic Cottages, the shared Guest Area, Parking Area and Fire Place, but neither the factsheet nor the brochure states which numbered cottages are Double Cottages versus Triple Cottages — that unit-to-type mapping is not documented anywhere in the source material. The room categories below are therefore listed without official cottage numbers; confirm specific cottage assignments with camp staff before using unit numbers in guest-facing copy. Sources: Soroi Leopards Lair Factsheet.pdf, Soroi Leopards Lair Brochure 2025.pdf.",
+
+  "accessibilityNote": "[Unverified] The factsheet states wheelchair access is 'Possible with assistance in certain cases' — no specific wheelchair-accessible or ramp-modified cottage is named in either source document. Source: Soroi Leopards Lair Factsheet.pdf.",
+
+  "glanceColumns": ["Type", "Units", "Bed Configuration", "Sleeps", "Key Features"],
+
+  "roomTypes": [
+    {
+      "slug": "double-cottage",
+      "name": "Double Cottage",
+      "unitCount": 3,
+      "unitNames": ["Double Cottage 1", "Double Cottage 2", "Double Cottage 3"],
+      "unitNumbers": "Unconfirmed — see note above",
+      "sleeps": "2 adults (1 king-size bed)",
+      "bedConfig": "1 king-size bed",
+      "about": "One of Soroi Leopards Lair's five thatched-roof, rustic-luxury cottages set into the hillside above the Lumo Conservancy, each opening onto its own panoramic outdoor deck looking out toward Tsavo West. The Double Cottage sleeps two in a king-size bed dressed with mosquito netting, with an en-suite bathroom and shower, a wardrobe and a writing desk, plus bespoke organic soaps and care products. [Inference] Three of the property's five cottages are read as Double Cottages — the factsheet's total of '5 Rustic Cottages' minus its confirmed '2 triple rooms' leaves three doubles; this is not stated as a named category count anywhere in the source documents. [Unverified] Which of the five numbered cottages shown on the property layout map correspond to the Double Cottage category is not confirmed — see the note on the wayfinding page. [Unverified] The brochure lists a 'fully equipped kitchen' in two of the property's five cottages, while the factsheet describes a general 'kitchenette' for all cottages — it is not confirmed whether either of the two full-kitchen cottages falls within this Double Cottage category.",
+      "features": [
+        "1 king-size bed",
+        "En-suite bathroom & shower",
+        "Wardrobe",
+        "Writing desk",
+        "Private outdoor deck with lounge furniture & panoramic views",
+        "Fridge",
+        "Complimentary Wi-Fi",
+        "Filtered water",
+        "Bespoke organic soaps & care products",
+        "[Unverified] Kitchen fitted in 2 of the property's 5 cottages (kitchenette in the remainder) — which specific cottages is not confirmed"
+      ],
+      "photos": [
+        { "src": "images/double-cottage/double-01-exterior.jpg", "alt": "Double Cottage — exterior on the hillside" },
+        { "src": "images/double-cottage/double-02-bed.jpg", "alt": "Double Cottage — king-size bed under mosquito netting" },
+        { "src": "images/double-cottage/double-03-veranda.jpg", "alt": "Double Cottage — outdoor deck and kitchenette with view over the conservancy" },
+        { "src": "images/double-cottage/double-04-bathroom.jpg", "alt": "Double Cottage — en-suite bathroom" },
+        { "src": "images/double-cottage/double-05-lounge.jpg", "alt": "Double Cottage — deck lounge seating" },
+        { "src": "images/double-cottage/double-06-exterior-close.jpg", "alt": "Double Cottage — thatched-roof exterior" }
+      ]
+    },
+    {
+      "slug": "triple-cottage",
+      "name": "Triple Cottage",
+      "unitCount": 2,
+      "unitNames": ["Triple Cottage 1", "Triple Cottage 2"],
+      "unitNumbers": "Unconfirmed — see note above",
+      "sleeps": "up to 3 adults (1 king-size bed & 1 single bed)",
+      "bedConfig": "1 king-size bed & 1 single bed",
+      "about": "The Triple Cottage sleeps up to three across a king-size bed and a single bed, both dressed with mosquito netting, sharing the same en-suite bathroom, wardrobe and private outdoor deck found throughout the camp. [Unverified] Confirmed directly by the factsheet ('Triples Allowed — Yes, 2 triple rooms'), two of the property's five cottages are Triple Cottages. [Unverified] Which of the five numbered cottages shown on the property layout map correspond to the Triple Cottage category is not confirmed — see the note on the wayfinding page. As with the Double Cottage, filtered water, complimentary Wi-Fi and bespoke organic soaps and care products are provided. [Unverified] The brochure lists a 'fully equipped kitchen' in two of the property's five cottages, while the factsheet describes a general 'kitchenette' for all cottages — it is not confirmed whether either of the two full-kitchen cottages falls within this Triple Cottage category.",
+      "features": [
+        "1 king-size bed & 1 single bed",
+        "En-suite bathroom & shower",
+        "Wardrobe",
+        "Private outdoor deck with lounge furniture & panoramic views",
+        "Fridge",
+        "Complimentary Wi-Fi",
+        "Filtered water",
+        "Bespoke organic soaps & care products",
+        "[Unverified] Kitchen fitted in 2 of the property's 5 cottages (kitchenette in the remainder) — which specific cottages is not confirmed"
+      ],
+      "photos": [
+        { "src": "images/triple-cottage/triple-01-beds.jpg", "alt": "Triple Cottage — king-size bed and single bed under mosquito netting" },
+        { "src": "images/triple-cottage/triple-02-pathway.jpg", "alt": "Triple Cottage — approach path with Tsavo hills beyond" },
+        { "src": "images/triple-cottage/triple-03-kitchenette.jpg", "alt": "Cottage kitchenette detail" },
+        { "src": "images/triple-cottage/triple-04-turndown.jpg", "alt": "Cottage bed being turned down by camp staff" }
+      ]
+    }
+  ],
+
+  "sources": [
+    "Soroi Leopards Lair Factsheet.pdf (Assets/Documents /Soroi Leopards Lair/)",
+    "Soroi Leopards Lair Brochure 2025.pdf (Assets/Documents /Soroi Leopards Lair/)",
+    "data/rules/design-rules.md"
+  ]
+}

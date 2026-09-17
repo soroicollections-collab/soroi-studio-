@@ -1,0 +1,108 @@
+{
+  "property": "lions-bluff",
+  "propertyName": "Soroi Lions Bluff Lodge",
+  "location": "Lumo Community Wildlife Sanctuary, Tsavo, Kenya",
+  "contact": "+ 254 754 351 908 · reservations@soroi.com · www.soroi.com",
+
+  "brand": {
+    "fonts": { "display": "Cinzel", "body": "Poppins" },
+    "colors": {
+      "parchment": "#F0EBE3",
+      "parchmentMid": "#E8E0D5",
+      "parchmentLine": "#D4C9B8",
+      "parchmentDark": "#B8AA96",
+      "ink": "#2C2C2C",
+      "inkMid": "#4A4035",
+      "taupe": "#766553",
+      "bronze": "#C4A265",
+      "tsavoEarth": "#3D2B1F",
+      "maraGold": "#8B6914",
+      "terracotta": "#C08361",
+      "oliveGold": "#C0AD5B",
+      "deepBurgundy": "#790D0D"
+    },
+    "source": "data/rules/design-rules.md — confirmed 2026-09-03"
+  },
+
+  "coverImage": "images/cover/cover-hero.jpg",
+  "dividerImage": "images/cover/divider-eland.jpg",
+  "dividerPosition": "center 40%",
+  "logo": "images/cover/lions-bluff-logo.png",
+  "layoutMap": "images/cover/layout-map.jpg",
+
+  "note": "[Unverified] The fact sheet and brochure name all 12 suites (Property Layout page) and state the Luxury Suite category splits into 4 Double suites (1 king-size bed) and 5 Triple suites (1 king-size bed & 1 single bed), but neither document states which of the 9 named Luxury Suites (The Bluff, Lions Rock, Tsavo, Taita Hills, Mt Kilimanjaro, Challa, Jipe, Mutanda, Usambara) are Doubles versus Triples. This room guide lists all 9 names together under one Luxury Suite category rather than guessing the split — confirm the per-suite bed configuration with Yasin/the lodge before publishing guest-facing copy that names a specific suite's bed type. [Unverified] The standalone factsheet PDF states \"Triples Allowed: Yes – 5 triple rooms (King-size bed+single bed)\" and \"Luxury Suite: 5 triples (1 King size bed and 1 single)\", which is internally consistent and matches the brochure's dedicated \"Triple Luxury Suites: 5\" page — used here. An older revision of the standalone factsheet also circulated a conflicting \"3 triple rooms\" / \"1 King size bed and 1 single and 1 double\" figure; that figure is not used as it does not reconcile with the confirmed 9-suite/4-double/5-triple total.",
+
+  "accessibilityNote": "The lodge has 1 Accessibility Room: Lions Rock (Suite 3), a wheelchair-accessible Luxury Suite. The fact sheet also confirms general property wheelchair accessibility (\"Wheelchair Accessibility: Yes\"). Source: Soroi Lions Bluff Factsheet.pdf and property layout page.",
+
+  "glanceColumns": ["Type", "Units", "Bed Configuration", "Sleeps", "Key Features"],
+
+  "roomTypes": [
+    {
+      "slug": "luxury-suite",
+      "name": "Luxury Suite",
+      "unitCount": 9,
+      "unitNames": ["The Bluff", "Lions Rock", "Tsavo", "Taita Hills", "Mt Kilimanjaro", "Challa", "Jipe", "Mutanda", "Usambara"],
+      "unitNumbers": "1, 3–8, 11–12",
+      "sleeps": "2 adults (4 suites: king bed only) or 2 adults + 1 (5 suites: king bed + single bed)",
+      "bedConfig": "4 suites: 1 king-size bed · 5 suites: 1 king-size bed & 1 single bed [Unverified which named suite has which configuration]",
+      "about": "The lodge's core accommodation — 9 suites perched along the bluff, each opening onto its own panoramic outside deck looking out over the Lumo Conservancy and, on clear days, the Taita Hills and the Tsavo plains below. Every suite is en-suite with an indoor and outdoor shower, and comes with butler service and private dining available on request, coffee & tea making facilities, a mini bar, a safe, in-room nibbles, a hair dryer, binoculars, yoga mats, and an intercom connecting to all rooms and the main areas. Of the 9 suites, 4 are Double Luxury Suites furnished with a single king-size bed, and 5 are Triple Luxury Suites furnished with a king-size bed plus a single bed. [Unverified] Which of the 9 named suites — The Bluff, Lions Rock, Tsavo, Taita Hills, Mt Kilimanjaro, Challa, Jipe, Mutanda or Usambara — falls into the Double group versus the Triple group is not stated in the fact sheet or brochure; the property layout page groups them only as \"Luxury Suites\" plus one \"Wheelchair Accessible Suite\" (Lions Rock, Suite 3), without a Double/Triple breakdown. Confirm the per-suite bed configuration before naming a specific suite in guest-facing copy that depends on it.",
+      "accessibility": {
+        "units": [
+          { "name": "Lions Rock", "number": "3", "notes": "The property's single Accessibility Room — a wheelchair-accessible Luxury Suite, shown with its own icon on the property layout page." }
+        ]
+      },
+      "features": [
+        "King-size bed (4 suites) or king-size bed & single bed (5 suites)",
+        "En-suite bathroom with indoor & outdoor shower",
+        "Butler service & private dining available on request",
+        "Coffee & tea making facilities, mini bar, in-room nibbles",
+        "Safe for valuables",
+        "Hair dryer, binoculars, yoga mats",
+        "Intercom to all rooms and main areas",
+        "Complimentary Wi-Fi",
+        "Panoramic outside deck",
+        "Complimentary laundry service"
+      ],
+      "photos": [
+        { "src": "images/luxury-suite/suite-01-bed-sunset.jpg", "alt": "Luxury Suite — four-poster bed at sunset, panoramic view" },
+        { "src": "images/luxury-suite/suite-02-deck-view.jpg", "alt": "Luxury Suite — private deck seating over the plains" },
+        { "src": "images/luxury-suite/suite-03-deck-seating.jpg", "alt": "Luxury Suite — outside deck day bed" },
+        { "src": "images/luxury-suite/suite-04-bathroom.jpg", "alt": "Luxury Suite — en-suite double vanity" },
+        { "src": "images/luxury-suite/suite-05-outdoor-shower.jpg", "alt": "Luxury Suite — indoor and outdoor shower at night" },
+        { "src": "images/luxury-suite/suite-06-bed-night.jpg", "alt": "Luxury Suite — bed at night" }
+      ]
+    },
+    {
+      "slug": "family-suite",
+      "name": "Two-Bedroom Family Suite",
+      "unitCount": 2,
+      "unitNames": ["Lumo", "Kasigau / Maktau"],
+      "unitNumbers": "2, 9–10",
+      "sleeps": "5 (Lumo) or 4 (Kasigau / Maktau)",
+      "bedConfig": "Lumo: a double en-suite room plus a triple en-suite room (3 separate beds) · Kasigau / Maktau: double-storey, 1 king-size double bedroom + 1 twin bedroom connected by internal stairs",
+      "about": "Two configurations of family accommodation. Lumo (Suite 2) sleeps 5 across a double en-suite room and a connecting triple en-suite room with three separate beds. Kasigau and Maktau (Suites 9 and 10) are two connected, double-storey structures forming a single family suite that sleeps 4 — a king-size double bedroom on one level and a twin bedroom on the other, linked by internal stairs. [Inference] As with the Luxury Suites, general lodge-wide services — Wi-Fi, butler service and private dining on request, complimentary laundry — are understood to extend to the Family Suites, since the fact sheet lists these under lodge-wide \"Private Dining\" and \"Laundry\" entries rather than per room type; the fact sheet and brochure do not itemise a full in-room amenity list (mini bar, safe, hair dryer etc.) specifically for the Family Suites the way they do for the Luxury Suites, so those are not claimed here as confirmed.",
+      "features": [
+        "Lumo: double en-suite room + triple en-suite room (3 separate beds), sleeps 5",
+        "Kasigau / Maktau: double-storey, king-size bedroom + twin bedroom linked by internal stairs, sleeps 4",
+        "Complimentary Wi-Fi [Inference — lodge-wide amenity]",
+        "Butler service & private dining available on request [Inference — lodge-wide amenity]",
+        "Complimentary laundry service [Inference — lodge-wide amenity]",
+        "[Unverified] Full in-room feature list (mini bar, safe, hair dryer) not itemised for this room type in the source documents"
+      ],
+      "photos": [
+        { "src": "images/family-suite/family-01-twin-king.jpg", "alt": "Two-Bedroom Family Suite — connecting bedrooms" },
+        { "src": "images/family-suite/family-02-deck-night.jpg", "alt": "Two-Bedroom Family Suite — deck at dusk" },
+        { "src": "images/family-suite/family-03-desk-deck.jpg", "alt": "Two-Bedroom Family Suite — writing desk and private deck" },
+        { "src": "images/family-suite/family-04-twin-beds.jpg", "alt": "Two-Bedroom Family Suite — twin beds" },
+        { "src": "images/family-suite/family-05-bathroom-night.jpg", "alt": "Two-Bedroom Family Suite — en-suite bathroom at night" },
+        { "src": "images/family-suite/family-06-bed-day.jpg", "alt": "Two-Bedroom Family Suite — king bedroom by day" }
+      ]
+    }
+  ],
+
+  "sources": [
+    "Soroi Lions Bluff Factsheet.pdf (Assets/Documents /Soroi Lions Bluff/)",
+    "Soroi Lions Bluff Lodge Brochure.pdf (Assets/Documents /Soroi Lions Bluff/) — including its embedded Factsheet and Property Layout pages",
+    "data/rules/design-rules.md"
+  ]
+}

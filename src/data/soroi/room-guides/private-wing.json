@@ -1,0 +1,136 @@
+{
+  "property": "private-wing",
+  "propertyName": "Soroi Private Wing",
+  "location": "Olare Orok River, Maasai Mara National Reserve, Kenya",
+  "contact": "+ 254 700 141736 · reservations@soroi.com · www.soroi.com",
+
+  "brand": {
+    "fonts": { "display": "Cinzel", "body": "Poppins" },
+    "colors": {
+      "parchment": "#F0EBE3",
+      "parchmentMid": "#E8E0D5",
+      "parchmentLine": "#D4C9B8",
+      "parchmentDark": "#B8AA96",
+      "ink": "#2C2C2C",
+      "inkMid": "#4A4035",
+      "taupe": "#766553",
+      "bronze": "#C4A265",
+      "tsavoEarth": "#3D2B1F",
+      "maraGold": "#8B6914"
+    },
+    "source": "data/rules/design-rules.md — confirmed 2026-09-03"
+  },
+
+  "coverImage": "images/cover/cover-hero.jpg",
+  "dividerImage": "images/cover/divider-firepit.jpg",
+  "dividerPosition": "50% 40%",
+  "logo": "images/cover/private-wing-logo.png",
+  "layoutMap": "images/cover/layout-map.jpg",
+
+  "note": "[Unverified] The property layout map (from the Soroi Private Wing Fact Sheet) names and numbers all 12 tents and confirms Tent 3 (Giraffe) and Tent 4 (Elephant) as the two Family Tents, but does not indicate which of the remaining ten tents (1, 2, 5–12: Warthog, Buffalo, Rhino, Ibis, Crown Crane, Crocodile, Hyena, Gazelle, Lioness, Wildebeest) are River-Facing versus Forest-Facing — neither the Fact Sheet nor the 2025 Brochure states this split by name/number. Confirm the per-tent assignment with Yasin before this guide is used for guest-facing wayfinding. [Inference] CLAUDE.md's portfolio summary describes Private Wing as '8 river-facing tents, 4 forest-facing tents, 2 family tents' (14 total); the primary source documents (Fact Sheet and 2025 Brochure, both closer to the ground truth and internally consistent with each other) instead confirm 6 River-Facing Luxury Tents, 4 Forest-Facing Luxury Tents and 2 River-Facing Family Tents — 12 total. This guide follows the Fact Sheet/Brochure figures as the more authoritative source; flag this discrepancy to Yasin.",
+
+  "accessibilityNote": "[Unverified] The Fact Sheet lists wheelchair access as 'Possible with assistance in certain cases' — no specific unit(s) at Soroi Private Wing are named as wheelchair-accessible or modified, unlike the named-unit accessibility documented for Soroi Amboseli. Confirm with Yasin before making any guest-facing accessibility claim about a particular tent.",
+
+  "glanceColumns": ["Type", "Units", "Bed Configuration", "Sleeps", "Key Features"],
+
+  "roomTypes": [
+    {
+      "slug": "river-tent",
+      "name": "River-Facing Luxury Tent",
+      "unitCount": 6,
+      "unitNames": ["[Unverified — see note: exact tent names/numbers assigned to this category are not specified in the source documents]"],
+      "unitNumbers": "6 of Tents 1, 2, 5–12 — exact assignment [Unverified], not itemised in source documents",
+      "sleeps": "2 adults + 1 (king bed + single bed)",
+      "bedConfig": "1 king-size bed & 1 single bed",
+      "about": "Each of the six River-Facing Luxury Tents overlooks the Olare Orok River and comes with a king-size bed alongside a single bed, an en-suite bathroom with an indoor shower, and bespoke organic soaps and care products. A minibar and an extended veranda with deck chairs and comfortable lounge sofas complete the tent, giving guests their own private stretch of riverbank to sit out on. [Inference] The property's own photography of this category consistently shows dark mahogany-toned wood furniture and deep red/maroon soft furnishings (bed runners, cushions, rugs) — this is a visual observation from the photography rather than a specification stated in the Fact Sheet or Brochure text, but it is consistent with CLAUDE.md's description of Private Wing's maroon furnishing theme. Wi-Fi is available throughout camp and the property runs on 24-hour solar power.",
+      "accessibility": {
+        "gapNote": "[Unverified] No specific unit within this category is documented as wheelchair accessible. Property-wide, access is described only as 'possible with assistance in certain cases' (Fact Sheet) — confirm with Yasin before naming any specific accessible tent."
+      },
+      "features": [
+        "1 king-size bed & 1 single bed",
+        "En-suite bathroom with indoor shower",
+        "Bespoke organic soaps & care products",
+        "Minibar",
+        "Wi-Fi",
+        "Writing desk & wardrobe",
+        "Extended veranda with deck chairs & comfortable lounge sofas"
+      ],
+      "photos": [
+        { "src": "images/river-tent/river-01-overview.jpg", "alt": "River-Facing Luxury Tent — canopy bed overview" },
+        { "src": "images/river-tent/river-02-lounge.jpg", "alt": "River-Facing Luxury Tent — bed and terrace lounge seating" },
+        { "src": "images/river-tent/river-03-verandah.jpg", "alt": "River-Facing Luxury Tent — veranda with deck chairs" },
+        { "src": "images/river-tent/river-04-beds.jpg", "alt": "River-Facing Luxury Tent — king bed and single bed" },
+        { "src": "images/river-tent/river-05-washroom.jpg", "alt": "River-Facing Luxury Tent — en-suite bathroom" },
+        { "src": "images/river-tent/river-06-desk.jpg", "alt": "River-Facing Luxury Tent — writing desk and minibar" }
+      ]
+    },
+    {
+      "slug": "forest-tent",
+      "name": "Forest-Facing Luxury Tent",
+      "unitCount": 4,
+      "unitNames": ["[Unverified — see note: exact tent names/numbers assigned to this category are not specified in the source documents]"],
+      "unitNumbers": "4 of Tents 1, 2, 5–12 — exact assignment [Unverified], not itemised in source documents",
+      "sleeps": "2 adults + 1 (king bed + single bed)",
+      "bedConfig": "1 king-size bed & 1 single bed",
+      "about": "Each of the four Forest-Facing Luxury Tents overlooks the surrounding forest and shares the same core specification as the River-Facing category: a king-size bed and a single bed, en-suite bathroom with indoor shower, bespoke organic soaps and care products, minibar, and an extended veranda with deck chairs and comfortable lounge sofas. [Inference] The property's own photography of this category consistently shows a lighter, forest-green and cream palette (bed runners, cushions, curtains) in contrast to the River-Facing Tents' maroon tones — a visual observation from the photography rather than a specification stated in the Fact Sheet or Brochure text, but consistent with CLAUDE.md's description of a forest-green furnishing theme at Private Wing. Wi-Fi is available throughout camp and the property runs on 24-hour solar power.",
+      "accessibility": {
+        "gapNote": "[Unverified] No specific unit within this category is documented as wheelchair accessible. Property-wide, access is described only as 'possible with assistance in certain cases' (Fact Sheet) — confirm with Yasin before naming any specific accessible tent."
+      },
+      "features": [
+        "1 king-size bed & 1 single bed",
+        "En-suite bathroom with indoor shower",
+        "Bespoke organic soaps & care products",
+        "Minibar",
+        "Wi-Fi",
+        "Writing desk & wardrobe",
+        "Extended veranda with deck chairs & comfortable lounge sofas"
+      ],
+      "photos": [
+        { "src": "images/forest-tent/forest-01-overview.jpg", "alt": "Forest-Facing Luxury Tent — twin canopy beds overview" },
+        { "src": "images/forest-tent/forest-02-bed.jpg", "alt": "Forest-Facing Luxury Tent — king canopy bed" },
+        { "src": "images/forest-tent/forest-03-alt.jpg", "alt": "Forest-Facing Luxury Tent — interior detail" },
+        { "src": "images/forest-tent/forest-04-beds.jpg", "alt": "Forest-Facing Luxury Tent — king bed and single bed" },
+        { "src": "images/forest-tent/forest-05-washroom.jpg", "alt": "Forest-Facing Luxury Tent — en-suite bathroom" },
+        { "src": "images/forest-tent/forest-06-desk.jpg", "alt": "Forest-Facing Luxury Tent — writing desk and minibar" }
+      ]
+    },
+    {
+      "slug": "family-tent",
+      "name": "River-Facing Family Tent",
+      "unitCount": 2,
+      "unitNames": ["Giraffe", "Elephant"],
+      "unitNumbers": "3–4",
+      "sleeps": "[Inference] up to 4 (1 king bed + 2 single beds)",
+      "bedConfig": "1 king-size bed & 2 single beds",
+      "about": "Soroi Private Wing's two Family Tents — Giraffe (Tent 3) and Elephant (Tent 4) — both overlook the river and are built for families travelling together, with a king-size bed and two single beds, en-suite bathroom, sunken terrace seating and a private terrace. Each tent carries a wardrobe and writing desk plus minibar and Wi-Fi. [Inference] As with the River-Facing Luxury Tents, the property's own photography of the Family Tents shows the same dark mahogany-toned wood furniture and deep red/maroon soft furnishings — a visual observation from the photography rather than a specification stated in the Fact Sheet or Brochure text. The property runs on 24-hour solar power.",
+      "accessibility": {
+        "gapNote": "[Unverified] No specific unit within this category is documented as wheelchair accessible. Property-wide, access is described only as 'possible with assistance in certain cases' (Fact Sheet) — confirm with Yasin before naming any specific accessible tent."
+      },
+      "features": [
+        "1 king-size bed & 2 single beds",
+        "En-suite bathroom",
+        "Bespoke organic soaps & care products",
+        "Sunken terrace seating",
+        "Private terrace",
+        "Wardrobe & writing desk",
+        "Minibar",
+        "Wi-Fi"
+      ],
+      "photos": [
+        { "src": "images/family-tent/family-01-desk.jpg", "alt": "River-Facing Family Tent — writing desk" },
+        { "src": "images/family-tent/family-02-bed.jpg", "alt": "River-Facing Family Tent — king canopy bed" },
+        { "src": "images/family-tent/family-03-bed-detail.jpg", "alt": "River-Facing Family Tent — bed detail" },
+        { "src": "images/family-tent/family-04-washroom.jpg", "alt": "River-Facing Family Tent — indoor shower" },
+        { "src": "images/family-tent/family-05-terrace.jpg", "alt": "River-Facing Family Tent — private terrace lounge seating" },
+        { "src": "images/family-tent/family-06-vanity.jpg", "alt": "River-Facing Family Tent — en-suite bathroom vanity" }
+      ]
+    }
+  ],
+
+  "sources": [
+    "Soroi Private Wing Factsheet.pdf (Assets/Documents /Soroi Private Wing/)",
+    "Soroi Private Wing 2025 Brochure.pdf (Assets/Documents /Soroi Private Wing/)",
+    "data/rules/design-rules.md",
+    "CLAUDE.md (portfolio summary — cross-checked, see note field for discrepancy against primary sources)"
+  ]
+}

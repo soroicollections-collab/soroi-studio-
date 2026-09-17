@@ -1,0 +1,138 @@
+{
+  "property": "amboseli",
+  "propertyName": "Soroi Amboseli",
+  "location": "Amboseli National Park, Kenya",
+  "contact": "+ 254 754 351 908 · reservations@soroi.com · www.soroi.com",
+
+  "brand": {
+    "fonts": { "display": "Cinzel", "body": "Poppins" },
+    "colors": {
+      "parchment": "#F0EBE3",
+      "parchmentMid": "#E8E0D5",
+      "parchmentLine": "#D4C9B8",
+      "parchmentDark": "#B8AA96",
+      "ink": "#2C2C2C",
+      "inkMid": "#4A4035",
+      "taupe": "#766553",
+      "bronze": "#C4A265",
+      "tsavoEarth": "#3D2B1F",
+      "maraGold": "#8B6914"
+    },
+    "source": "data/rules/design-rules.md — confirmed 2026-06-14"
+  },
+
+  "coverImage": "images/cover/cover-hero.jpg",
+  "dividerImage": "images/cover/divider-elephant.jpg",
+  "dividerPosition": "62% 45%",
+  "logo": "images/cover/amboseli-logo.png",
+  "layoutMap": "images/cover/layout-map.png",
+
+  "note": "[Unverified] Top-down/aerial room photography does not yet exist for this property — the property layout map alongside is used for wayfinding instead. A per-room top-down page can be added once that photography is commissioned.",
+
+  "accessibilityNote": "Wheelchair-accessible units: Boma (Unit 9, kids' side of the Family Unit) and Siana (Unit 10, a Safari Luxury Walk-in Tent, fully modified). Ramped access is provided to Units 9 & 10, the spa, and public areas; one accessible toilet is available in the public area. Confirmed 2026-09-06 by Daniel Majanga Kebeya, Manager Soroi Amboseli (\"Soroi Collection Room Guides\" email thread), naming both tents explicitly. Source: data/copy-library/amboseli.md.",
+
+  "glanceColumns": ["Type", "Units", "Bed Configuration", "Sleeps", "Key Features"],
+
+  "roomTypes": [
+    {
+      "slug": "safari-tent",
+      "name": "Safari Luxury Walk-in Tent",
+      "unitCount": 13,
+      "unitNames": ["Olkeri", "Enkop", "Olakira", "Siana", "Nashipai", "Lemayan", "Olmarei", "Oltome", "Enkare", "Tempesi", "Elerai", "Enkito", "Emayian"],
+      "unitNumbers": "2–7, 10–16",
+      "sleeps": "2 adults + 1 (king bed + single bed)",
+      "bedConfig": "1 king-size bed & 1 single bed",
+      "about": "The camp's core accommodation — 13 identical walk-in tents built on stilts under acacia forest shade, each opening onto its own private terrace overlooking the park below. Inside, a king-size bed sits alongside a single bed, with a writing desk, overhead fan and en-suite bathroom completing a generous, naturally ventilated canvas home designed for the bush. A butler hatch allows for discreet in-tent service, and each tent is serviced every morning while guests are at breakfast, with a second turn-down available on request. The camp runs on 24-hour solar power with backup generator support, so lighting and charging are available throughout the tent day and night. Olkeri (Tent 2) and Enkop (Tent 3) are confirmed to have clear views of Mount Kilimanjaro (Daniel Majanga Kebeya, Manager Soroi Amboseli, 2026-09-06). [Unverified] view orientation for the other 11 tents in this category — confirm with Yasin before making view claims for any other unit in guest-facing copy.",
+      "accessibility": {
+        "units": [
+          { "name": "Siana", "number": "10", "notes": "Wheelchair accessible (fully modified) — ramped access from the main path. Confirmed 2026-09-06 by Daniel Majanga Kebeya, Manager Soroi Amboseli." }
+        ]
+      },
+      "features": [
+        "1 king-size bed & 1 single bed",
+        "Writing desk",
+        "En-suite bathroom",
+        "Butler hatch",
+        "Overhead fan",
+        "Minibar",
+        "Safe for valuables",
+        "Hairdryer",
+        "Private terrace with wooden decking & comfortable lounge furniture"
+      ],
+      "photos": [
+        { "src": "images/safari-tent/tent-01-overview.jpg", "alt": "Safari Luxury Walk-in Tent — exterior" },
+        { "src": "images/safari-tent/tent-02-bed.jpg", "alt": "Safari Luxury Walk-in Tent — king bed" },
+        { "src": "images/safari-tent/tent-03-terrace.jpg", "alt": "Safari Luxury Walk-in Tent — private terrace" },
+        { "src": "images/safari-tent/tent-04-bathroom.jpg", "alt": "Safari Luxury Walk-in Tent — bathroom" },
+        { "src": "images/safari-tent/tent-05-night.jpg", "alt": "Safari Luxury Walk-in Tent — exterior at night" },
+        { "src": "images/safari-tent/tent-06-desk.jpg", "alt": "Safari Luxury Walk-in Tent — writing desk" }
+      ]
+    },
+    {
+      "slug": "family-unit",
+      "name": "Two-Bedroom Family Unit",
+      "unitCount": 2,
+      "unitNames": ["Enkang", "Boma"],
+      "unitNumbers": "8–9",
+      "sleeps": "up to 5 (king room + triple room)",
+      "bedConfig": "A king bedroom & a triple bedroom, both en suite",
+      "about": "Two connected bedrooms — a king room and a triple room, both en suite — sharing a joint terrace seating area that looks out over the wildlife-rich park below. Built for families travelling together, each bedroom carries the same naturally ventilated canvas-and-timber character found throughout the camp, with a butler hatch and minibar serving both rooms and the terrace doubling as a shared gathering space at the end of the day. Unit 9 (Boma) is one of the property's two wheelchair-accessible units (kids' side), reached via ramped access from the main path. As with every unit at Soroi Amboseli, tents are serviced each morning and the camp runs on 24-hour solar power with generator backup.",
+      "accessibility": {
+        "units": [
+          { "name": "Boma", "number": "9", "notes": "Wheelchair accessible (kids' side of this Family Unit) — ramped access from the main path. Confirmed 2026-09-07 by Daniel (Soroi Ops) via Michela Consiglio email." }
+        ]
+      },
+      "features": [
+        "King bedroom & triple bedroom, both en suite",
+        "Overhead fan",
+        "Butler hatch",
+        "Minibar",
+        "Safe for valuables",
+        "Hairdryer",
+        "Joint seating area on the private terrace overlooking the park below"
+      ],
+      "photos": [
+        { "src": "images/family-unit/family-01.jpg", "alt": "Two-Bedroom Family Unit — king bedroom" },
+        { "src": "images/family-unit/family-02.jpg", "alt": "Two-Bedroom Family Unit — king bed detail" },
+        { "src": "images/family-unit/family-05-twin-room.jpg", "alt": "Two-Bedroom Family Unit — triple bedroom" },
+        { "src": "images/family-unit/family-04.jpg", "alt": "Two-Bedroom Family Unit — terrace view" },
+        { "src": "images/family-unit/family-03.jpg", "alt": "Two-Bedroom Family Unit — bedroom detail" },
+        { "src": "images/family-unit/family-06-bathroom.jpg", "alt": "Two-Bedroom Family Unit — bathroom" }
+      ]
+    },
+    {
+      "slug": "deluxe-suite",
+      "name": "Deluxe / Starbed Suite",
+      "unitCount": 1,
+      "unitNames": ["Oldonyo"],
+      "unitNumbers": "1 (Deluxe Suite, adjacent to Arrival Area)",
+      "sleeps": "2 adults (children under 8 not permitted)",
+      "bedConfig": "1 king-size bed",
+      "about": "The property's single Deluxe Suite — Oldonyo — sits closest to the Arrival Area and is Soroi Amboseli's most private accommodation, with a confirmed clear view of Mount Kilimanjaro (Daniel Majanga Kebeya, Manager Soroi Amboseli, 2026-09-06). A king-size bed opens onto a private plunge pool and sun deck, with an indoor and outdoor shower, private bar and mini fridge completing the suite. A dedicated private butler is assigned for the length of the stay, arranging everything from private dining to a starbed set up on the terrace, subject to availability. Guests also have access to laundry service, yoga mats, binoculars and a complimentary private vehicle, subject to availability. Children under 8 years are not permitted in this suite.",
+      "features": [
+        "King-size bed",
+        "En-suite bathroom with indoor & outdoor shower",
+        "Private plunge pool with sun beds",
+        "Private bar & mini fridge",
+        "Starbed — subject to availability, booked on arrival",
+        "Private butler service & private dining",
+        "Complimentary private vehicle — subject to availability",
+        "Laundry service, hair dryer, binoculars, yoga mats"
+      ],
+      "photos": [
+        { "src": "images/deluxe-suite/deluxe-00-aerial.jpg", "alt": "Deluxe Suite — aerial view" },
+        { "src": "images/deluxe-suite/deluxe-01-overview.jpg", "alt": "Deluxe Suite — overview" },
+        { "src": "images/deluxe-suite/deluxe-02-pool.jpg", "alt": "Deluxe Suite — private plunge pool" },
+        { "src": "images/deluxe-suite/deluxe-03-starbed.jpg", "alt": "Deluxe Suite — starbed" },
+        { "src": "images/deluxe-suite/deluxe-04-outdoor.jpg", "alt": "Deluxe Suite — outdoor area" },
+        { "src": "images/deluxe-suite/deluxe-06-shower.jpg", "alt": "Deluxe Suite — indoor & outdoor shower" }
+      ]
+    }
+  ],
+
+  "sources": [
+    "Soroi Amboseli Fact Sheet.pdf (Assets/Documents /Soroi Amboseli/Documents/)",
+    "data/copy-library/amboseli.md",
+    "data/rules/design-rules.md"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "property": "amboseli",
+  "propertyName": "Soroi Amboseli",
+  "tagline": "Beyond the Ordinary",
+  "location": "Amboseli National Park, Kenya",
+  "contact": "+ 254 754 351 908 · reservations@soroi.com · www.soroi.com",
+  "contactNote": "[Unverified] The old brochure listed a different number (+254 732 557 714) — the Fact Sheet and this document both use +254 754 351 908. Confirm which is current before publishing.",
+
+  "brand": {
+    "fonts": { "display": "Cinzel", "body": "Poppins" },
+    "colors": {
+      "parchment": "#F0EBE3",
+      "parchmentMid": "#E8E0D5",
+      "parchmentLine": "#D4C9B8",
+      "parchmentDark": "#B8AA96",
+      "ink": "#2C2C2C",
+      "inkMid": "#4A4035",
+      "taupe": "#766553",
+      "bronze": "#C4A265",
+      "tsavoEarth": "#3D2B1F",
+      "maraGold": "#8B6914"
+    },
+    "source": "data/rules/design-rules.md — confirmed 2026-06-14. Note: the old Canva brochure used a different terracotta/cream palette; this draft keeps the confirmed parchment/bronze system instead so it stays consistent with the Room Guide and design-rules.md — flag if you want the old look preserved instead."
+  },
+
+  "logo": "images/cover/amboseli-logo.png",
+  "coverImage": "images/cover/cover-hero.jpg",
+
+  "locationImage": "images/location/usp-elephant-sunset.jpg",
+  "locationMap": "images/location/kenya-map.png",
+  "locationIntro": "Tucked into a forested enclave at the heart of Amboseli National Park, Soroi Amboseli offers an intimate blend of untamed wilderness and quiet, modern comfort. Every tent faces Mount Kilimanjaro, its white cap rising above wide, sun-bleached plains. This is one of the few places on earth where the landscape does the talking, and where stillness arrives each morning just before the herd crosses the pan.",
+
+  "factsheet": {
+    "location": "Amboseli National Park",
+    "airstrip": "Amboseli Airstrip (approx. 15 min drive away)",
+    "gps": "2.66246° S, 37.18561° E",
+    "drivingTime": "Approx. 4 to 4.5 hrs from Nairobi",
+    "checkIn": "12:00",
+    "checkOut": "10:00",
+    "maxGuests": 51,
+    "tourLeaderAccommodation": "2 tour leader/guide tents",
+    "conferenceFacility": "[TBC — not listed on the official Fact Sheet; confirm with Yasin before publishing]",
+    "roomCounts": [
+      { "type": "Safari Luxury Walk-in Tent", "count": 13 },
+      { "type": "Two-Bedroom Family Unit", "count": 2 },
+      { "type": "Deluxe / Starbed Suite", "count": 1 }
+    ],
+    "totalRooms": 16,
+    "source": "Soroi Amboseli Fact Sheet.pdf — Assets/Documents /Soroi Amboseli/Documents/. This replaces the [TBC] placeholders in the old Canva brochure for airstrip, GPS, driving time and check-in/out, which are now confirmed."
+  },
+
+  "layoutMap": "images/cover/layout-map.jpg",
+  "layoutNote": "[Unverified] Top-down/aerial photography of individual room interiors does not yet exist for this property — a per-room top-down page can be added once that photography is commissioned. This page uses the official property layout map instead.",
+
+  "publicAreas": [
+    { "src": "images/public-areas/dining.jpg", "alt": "Indoor dining area", "label": "Dining Area" },
+    { "src": "images/public-areas/firepit.jpg", "alt": "Fire pit lounge deck", "label": "Fire Pit Lounge" },
+    { "src": "images/public-areas/pool.jpg", "alt": "Infinity pool at dusk", "label": "Infinity Pool" },
+    { "src": "images/public-areas/poolside.jpg", "alt": "Poolside deck among acacia trees", "label": "Pool Deck" }
+  ],
+
+  "roomTypes": [
+    {
+      "slug": "safari-tent",
+      "name": "Safari Luxury Walk-in Tent",
+      "unitCount": 13,
+      "unitNames": ["Olkeri", "Enkop", "Olakira", "Siana", "Nashipai", "Lemayan", "Olmarei", "Oltome", "Enkare", "Tempesi", "Elerai", "Enkito", "Emayian"],
+      "unitNumbers": "2–7, 10–16",
+      "sleeps": "2 adults + 1 (king bed + single bed)",
+      "bedConfig": "1 king-size bed & 1 single bed",
+      "about": "The camp's core accommodation — 13 identical walk-in tents built on stilts under acacia forest shade, each opening onto its own private terrace overlooking the park below. Inside, a king-size bed sits alongside a single bed, with a writing desk, overhead fan and en-suite bathroom completing a generous, naturally ventilated canvas home designed for the bush. A butler hatch allows for discreet in-tent service, and each tent is serviced every morning while guests are at breakfast, with a second turn-down available on request. The camp runs on 24-hour solar power with backup generator support, so lighting and charging are available throughout the tent day and night. Olkeri (Tent 2) and Enkop (Tent 3) are confirmed to have clear views of Mount Kilimanjaro (Daniel Majanga Kebeya, Manager Soroi Amboseli, 2026-09-06); Siana (Tent 10) is one of the property's two wheelchair-accessible units, fully modified, reached via ramped access. [Unverified] view orientation for the other 11 tents in this category — confirm with Yasin before making view claims for any other unit in guest-facing copy. [Flag] This per-unit data narrows the blanket \"every tent faces Kilimanjaro\" claim used elsewhere in this brochure (see locationIntro and uspPoints) to 3 of 16 confirmed units with a *clear* view — reconcile the two before publishing.",
+      "features": [
+        "1 king-size bed & 1 single bed",
+        "Writing desk",
+        "En-suite bathroom",
+        "Butler hatch",
+        "Overhead fan",
+        "Minibar",
+        "Safe for valuables",
+        "Hairdryer",
+        "Private terrace with wooden decking & comfortable lounge furniture"
+      ],
+      "photos": [
+        { "src": "images/safari-tent/tent-01-overview.jpg", "alt": "Safari Luxury Walk-in Tent — exterior" },
+        { "src": "images/safari-tent/tent-02-bed.jpg", "alt": "Safari Luxury Walk-in Tent — king bed" },
+        { "src": "images/safari-tent/tent-03-terrace.jpg", "alt": "Safari Luxury Walk-in Tent — private terrace" },
+        { "src": "images/safari-tent/tent-04-bathroom.jpg", "alt": "Safari Luxury Walk-in Tent — bathroom" }
+      ]
+    },
+    {
+      "slug": "family-unit",
+      "name": "Two-Bedroom Family Unit",
+      "unitCount": 2,
+      "unitNames": ["Enkang", "Boma"],
+      "unitNumbers": "8–9",
+      "sleeps": "up to 5 (king room + triple room)",
+      "bedConfig": "A king bedroom & a triple bedroom, both en suite",
+      "about": "Two connected bedrooms — a king room and a triple room, both en suite — sharing a joint terrace seating area that looks out over the wildlife-rich park below. Built for families travelling together, each bedroom carries the same naturally ventilated canvas-and-timber character found throughout the camp, with a butler hatch and minibar serving both rooms and the terrace doubling as a shared gathering space at the end of the day. Unit 9 (Boma) is one of the property's two wheelchair-accessible units (kids' side), reached via ramped access from the main path — the other is Siana (Unit 10), a Safari Luxury Walk-in Tent. Confirmed 2026-09-06 by Daniel Majanga Kebeya, Manager Soroi Amboseli. As with every unit at Soroi Amboseli, tents are serviced each morning and the camp runs on 24-hour solar power with generator backup.",
+      "features": [
+        "King bedroom & triple bedroom, both en suite",
+        "Overhead fan",
+        "Butler hatch",
+        "Minibar",
+        "Safe for valuables",
+        "Hairdryer",
+        "Joint seating area on the private terrace overlooking the park below"
+      ],
+      "photos": [
+        { "src": "images/family-unit/family-01.jpg", "alt": "Two-Bedroom Family Unit — view 1" },
+        { "src": "images/family-unit/family-02.jpg", "alt": "Two-Bedroom Family Unit — view 2" },
+        { "src": "images/family-unit/family-03.jpg", "alt": "Two-Bedroom Family Unit — view 3" },
+        { "src": "images/family-unit/family-04.jpg", "alt": "Two-Bedroom Family Unit — view 4" }
+      ]
+    },
+    {
+      "slug": "deluxe-suite",
+      "name": "Deluxe / Starbed Suite",
+      "unitCount": 1,
+      "unitNames": ["Oldonyo"],
+      "unitNumbers": "1 (Deluxe Suite, adjacent to Arrival Area)",
+      "sleeps": "2 adults (children under 8 not permitted)",
+      "bedConfig": "1 king-size bed",
+      "about": "The property's single Deluxe Suite — Oldonyo — sits closest to the Arrival Area and is Soroi Amboseli's most private accommodation. A king-size bed opens onto a private plunge pool and sun deck, with an indoor and outdoor shower, private bar and mini fridge completing the suite. A dedicated private butler is assigned for the length of the stay, arranging everything from private dining to a starbed set up on the terrace, subject to availability. Guests also have access to laundry service, yoga mats, binoculars and a complimentary private vehicle, subject to availability. Children under 8 years are not permitted in this suite.",
+      "features": [
+        "King-size bed",
+        "En-suite bathroom with indoor & outdoor shower",
+        "Private plunge pool with sun beds",
+        "Private bar & mini fridge",
+        "Starbed — subject to availability, booked on arrival",
+        "Private butler service & private dining",
+        "Complimentary private vehicle — subject to availability",
+        "Laundry service, hair dryer, binoculars, yoga mats"
+      ],
+      "photos": [
+        { "src": "images/deluxe-suite/deluxe-01-overview.jpg", "alt": "Deluxe Suite — overview" },
+        { "src": "images/deluxe-suite/deluxe-02-pool.jpg", "alt": "Deluxe Suite — private plunge pool" },
+        { "src": "images/deluxe-suite/deluxe-03-starbed.jpg", "alt": "Deluxe Suite — starbed" },
+        { "src": "images/deluxe-suite/deluxe-04-outdoor.jpg", "alt": "Deluxe Suite — outdoor area" }
+      ]
+    }
+  ],
+
+  "facilities": {
+    "photos": [
+      { "src": "images/public-areas/firepit.jpg", "alt": "Lounge and dining deck" },
+      { "src": "images/public-areas/pool.jpg", "alt": "Infinity pool facing the marsh" }
+    ],
+    "teamPhoto": { "src": "images/team/team-welcome.jpg", "alt": "The Soroi Amboseli team" },
+    "bullets": [
+      "Lounge & outdoor / indoor dining area",
+      "Infinity pool, facing the forest, marsh & mountain",
+      "Spa and reception",
+      "Wheelchair-accessible units (9 & 10) and public areas",
+      "Complimentary Wi-Fi throughout camp",
+      "24hr solar power with backup generator"
+    ]
+  },
+
+  "uspImage": "images/location/usp-elephant-sunset.jpg",
+  "uspPoints": [
+    { "title": "Front-Row Views of Kilimanjaro", "body": "Every tent at Soroi Amboseli faces Mount Kilimanjaro — white cap, blue sky, nothing else needed. Few places on earth let the landscape do quite so much of the talking." },
+    { "title": "Walk-in Tents Under Acacia Forest", "body": "All 16 luxury tents are built on stilts under the shade of a beautiful acacia forest, facing Mount Kilimanjaro and a marsh frequently visited by elephants and other wildlife." },
+    { "title": "Accessibility", "body": "Soroi Amboseli offers wheelchair-accessible units and accessible public areas, so all guests can move freely and enjoy the experience without restriction." },
+    { "title": "Elephant Country", "body": "Amboseli's open plains and swamp edges are one of Africa's finest places to watch elephants move in family groups against the changing face of Kilimanjaro." },
+    { "title": "Part of the Soroi Collection", "body": "[Unverified — carried over from the old brochure, not confirmed against a current policy document] A portion of every stay contributes to the Community Wildlife & Conservation Project, supporting Kenya's wild places and the communities that call them home." }
+  ],
+
+  "activities": [
+    {
+      "title": "Game Drives",
+      "src": "images/activities/game-drive.jpg",
+      "body": "Amboseli is one of the finest game-viewing destinations in Africa — the open plains leave nowhere to hide. Elephant herds move across the salt flat, lions rest in fever-tree shade, and all of it unfolds against the changing face of Kilimanjaro."
+    },
+    {
+      "title": "Balloon Safari",
+      "src": "images/activities/balloon-safari.jpg",
+      "body": "At dawn, a hot air balloon lifts guests over the plains for a rare view of the mountain and the herds below."
+    },
+    {
+      "title": "Sundowners",
+      "src": "images/activities/sundowner.jpg",
+      "body": "As the afternoon light turns amber, the vehicle stops where the horizon is uninterrupted and the mountain is directly ahead — cold drinks, warm light, and an ever-changing sundowner scene."
+    }
+  ],
+
+  "sources": [
+    "Soroi Amboseli Fact Sheet.pdf (Assets/Documents /Soroi Amboseli/Documents/)",
+    "Canva design DAHTTKOjmtk — \"Soroi Amboseli Brochure\" (old brochure copy)",
+    "data/copy-library/amboseli.md",
+    "data/rules/design-rules.md"
+  ]
+}

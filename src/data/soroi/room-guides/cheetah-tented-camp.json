@@ -1,0 +1,148 @@
+{
+  "property": "cheetah-tented-camp",
+  "propertyName": "Soroi Cheetah Tented Camp",
+  "location": "Lumo Conservancy, Tsavo, Kenya",
+  "contact": "+ 254 754 351 908 · reservations@soroi.com · www.soroi.com",
+  "brand": {
+    "fonts": {
+      "display": "Cinzel",
+      "body": "Poppins"
+    },
+    "colors": {
+      "parchment": "#F0EBE3",
+      "parchmentMid": "#E8E0D5",
+      "parchmentLine": "#D4C9B8",
+      "parchmentDark": "#B8AA96",
+      "ink": "#2C2C2C",
+      "taupe": "#766553",
+      "bronze": "#C4A265",
+      "tsavoEarth": "#3D2B1F",
+      "maraGold": "#8B6914",
+      "terracotta": "#C08361",
+      "oliveGold": "#C0AD5B",
+      "deepBurgundy": "#790D0D"
+    },
+    "source": "data/rules/design-rules.md — confirmed 2026-09-03"
+  },
+  "coverImage": "/Volumes/SOROI/Assets/Media/Soroi Cheetah Tented Camp/Standard Tents/Soroi Cheetah Tented Camp-Standard tents- Room view.jpg",
+  "dividerImage": "/Volumes/SOROI/Assets/Media/Soroi Cheetah Tented Camp/Family Unit/Soroi Cheetah Tented Camp-Family Unit- Outside view.jpg",
+  "dividerPosition": "30% center",
+  "logo": "images/cover/cheetah-tented-camp-logo.png",
+  "note": "[Unverified] The two source documents for this property (the standalone Factsheet PDF and the combined Brochure + Factsheet PDF) disagree with each other internally on the precise bed-type breakdown within the 6 Standard Tents — one section lists 2 twin-bed rooms + 3 double-bed rooms + 1 four-bed room, another section of the same combined document instead lists 2 triple-bed rooms + 3 double-bed rooms + 1 four-bed room. Neither document states which physical unit numbers carry which bed configuration, in either the Standard Tent or Family Tent category. See each room type's About section below for the specific discrepancy. Confirm the correct breakdown, and which unit numbers it applies to, with Yasin before publishing guest-facing copy that names bed types against specific tent numbers.",
+  "accessibilityNote": "[Unverified] Both source fact sheets state wheelchair access at property level as 'Yes, with assistance' but do not name any specific step-free or purpose-modified unit, room type, or public area. Confirm which unit(s), if any, are accessible with Yasin before publishing accessibility guidance to guests. [Flag] Douglas Mwashi (GM, Chovu Lodge Ltd) noted in the 'Soroi Collection Room Guides' email thread (2026-09-05) that Rooms 1-3 now have veranda extensions and handrails fitted — this may be accessibility-relevant, but has not been confirmed as such; do not treat it as an accessibility claim until confirmed with Yasin.",
+  "glanceColumns": [
+    "Type",
+    "Units",
+    "Bed Configuration",
+    "Sleeps",
+    "Key Features"
+  ],
+  "roomTypes": [
+    {
+      "slug": "standard-tent",
+      "name": "Standard Tent",
+      "unitCount": 6,
+      "unitNames": [
+        "Tent 1",
+        "Tent 4",
+        "Tent 5",
+        "Tent 6",
+        "Tent 7",
+        "Tent 8"
+      ],
+      "unitNumbers": "1, 4–8",
+      "sleeps": "2 adults (one of the 6 tents sleeps up to 4 — see About)",
+      "bedConfig": "Twin or double bed, per tent — one of the 6 tents has 4 beds and sleeps up to 4 (see About for a source-document discrepancy on the exact split)",
+      "about": "Six tents make up the camp's standard accommodation, set on stilted timber platforms along the ridge path with private verandas looking out over the unfenced Lumo Conservancy bush below. Each tent has an en-suite bathroom with a hot/cold shower, a writing desk and complimentary Wi-Fi. [Unverified] The exact bed-type breakdown across the 6 tents is inconsistent between the property's own source documents: one section of the combined brochure/factsheet lists 2 twin-bed rooms, 3 double-bed rooms and 1 four-bed room (the four-bed room sleeping up to 4 guests with a single shared bathroom); another section of the very same document instead lists 2 triple-bed rooms, 3 double-bed rooms and the same four-bed room. Neither document states which of the 6 physical unit numbers (1, 4–8 on the property layout) carry which bed type. Confirm the correct breakdown, and which units it applies to, with Yasin before publishing guest-facing copy that names specific tent numbers by bed type. [Flag] Douglas Mwashi (GM, Chovu Lodge Ltd) noted 2026-09-05 that Tent 1 has since had a veranda extension and handrails fitted — the photos below predate this and still show the old veranda. New photography needed for Tent 1 before these photos can be considered current.",
+      "accessibility": {
+        "gapNote": "[Unverified] The property fact sheets list wheelchair access camp-wide as 'Yes, with assistance' but do not specify whether any Standard Tent is step-free or purpose-modified. Confirm with Yasin before naming a specific accessible unit in guest-facing copy."
+      },
+      "features": [
+        "Private en-suite bathroom with hot/cold shower",
+        "Writing desk",
+        "Private veranda with chairs, overlooking the conservancy",
+        "Complimentary Wi-Fi"
+      ],
+      "photos": [
+        {
+          "src": "/Volumes/SOROI/Assets/Media/Soroi Cheetah Tented Camp/Standard Tents/Soroi Cheetah Tented Camp-Standard tents- Interior- Room View.jpg",
+          "alt": "Standard Tent — interior room view with beds and veranda"
+        },
+        {
+          "src": "/Volumes/SOROI/Assets/Media/Soroi Cheetah Tented Camp/Standard Tents/Soroi Cheetah Tented Camp-Standard tents- Room view.jpg",
+          "alt": "Standard Tent — view across the conservancy from the tent"
+        },
+        {
+          "src": "/Volumes/SOROI/Assets/Media/Soroi Cheetah Tented Camp/Standard Tents/Soroi Cheetah Tented Camp-Standard tents-Double bed.jpg",
+          "alt": "Standard Tent — beds under mosquito netting"
+        },
+        {
+          "src": "/Volumes/SOROI/Assets/Media/Soroi Cheetah Tented Camp/Standard Tents/Soroi Cheetah Tented Camp-Standard tents-View at night.jpg",
+          "alt": "Standard Tent — exterior at night"
+        },
+        {
+          "src": "/Volumes/SOROI/Assets/Media/Soroi Cheetah Tented Camp/Standard Tents/Soroi Cheetah Tented Camp-Twin Tents.jpg",
+          "alt": "Standard Tent — twin bed configuration"
+        },
+        {
+          "src": "/Volumes/SOROI/Assets/Media/Soroi Cheetah Tented Camp/Standard Tents/Soroi Cheetah Tented Camp-Twin Tents_.jpg",
+          "alt": "Standard Tent — en-suite bathroom"
+        }
+      ]
+    },
+    {
+      "slug": "family-tent",
+      "name": "Two-Bedroom Family Tent",
+      "unitCount": 2,
+      "unitNames": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "unitNumbers": "2–3",
+      "sleeps": "4 or 5, depending on unit (see About)",
+      "bedConfig": "A king-size bedroom plus a second en-suite bedroom — a twin room in one unit, a triple room in the other — joined by a shared lounge",
+      "about": "The camp's two Family Tents sit near the fire pit and guest area, each pairing a king-size bedroom with a second en-suite bedroom around a shared lounge — built for families or small groups travelling together. One unit sleeps 4 (king bedroom plus a twin bedroom with 2 separate beds); the other sleeps 5 (king bedroom plus a triple bedroom with 3 separate beds). Both bedrooms in each unit are en suite, with 2 bathrooms and 2 showers per Family Tent, and each has its own private veranda with chairs. [Unverified] Neither source document confirms which physical unit — Unit 2 or Unit 3 on the property layout — corresponds to the sleeps-4 configuration versus the sleeps-5 configuration. Confirm with Yasin before naming a specific unit number against a specific sleeping capacity in guest-facing copy. [Flag] Douglas Mwashi (GM, Chovu Lodge Ltd) noted 2026-09-05 that both Family Tents (Units 2 & 3) have since had veranda extensions and handrails fitted — the photos below predate this and still show the old veranda. New photography needed before these photos can be considered current.",
+      "accessibility": {
+        "gapNote": "[Unverified] The property fact sheets list wheelchair access camp-wide as 'Yes, with assistance' but do not specify whether either Family Tent is step-free or purpose-modified. Confirm with Yasin before naming a specific accessible unit in guest-facing copy."
+      },
+      "features": [
+        "King-size bedroom plus a second en-suite bedroom (twin in one unit, triple in the other)",
+        "2 bathrooms & 2 showers per unit",
+        "Shared lounge/sitting area between the two bedrooms",
+        "Private veranda with chairs"
+      ],
+      "photos": [
+        {
+          "src": "/Volumes/SOROI/Assets/Media/Soroi Cheetah Tented Camp/Family Unit/Soroi Cheetah Tented Camp-Family Unit- Outside view.jpg",
+          "alt": "Two-Bedroom Family Tent — exterior at dusk"
+        },
+        {
+          "src": "/Volumes/SOROI/Assets/Media/Soroi Cheetah Tented Camp/Family Unit/Soroi Cheetah Tented Camp-Family Unit- double bed and 1 single bed.jpg",
+          "alt": "Two-Bedroom Family Tent — second bedroom with double and single bed"
+        },
+        {
+          "src": "/Volumes/SOROI/Assets/Media/Soroi Cheetah Tented Camp/Family Unit/Soroi Cheetah Tented Camp-Family Unit-Bathroom.jpg",
+          "alt": "Two-Bedroom Family Tent — en-suite bathroom"
+        },
+        {
+          "src": "/Volumes/SOROI/Assets/Media/Soroi Cheetah Tented Camp/Family Unit/Soroi Cheetah Tented Camp-Family Unit-King bed(1).jpg",
+          "alt": "Two-Bedroom Family Tent — king bedroom"
+        },
+        {
+          "src": "/Volumes/SOROI/Assets/Media/Soroi Cheetah Tented Camp/Family Unit/Soroi Cheetah Tented Camp-Family Unit-Private veranda.jpg",
+          "alt": "Two-Bedroom Family Tent — private veranda and shared lounge"
+        },
+        {
+          "src": "/Volumes/SOROI/Assets/Media/Soroi Cheetah Tented Camp/Family Unit/Soroi Cheetah Tented Camp-Family Unit-double bed.jpg",
+          "alt": "Two-Bedroom Family Tent — double bedroom detail"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "Soroi Cheetah Tented Camp Factsheet.pdf (Assets/Documents /Soroi Cheetah Tented Camp/)",
+    "Soroi Cheetah Tented Camp Brochure + FACTSHEET 2025 (3).pdf (Assets/Documents /Soroi Cheetah Tented Camp/)",
+    "data/rules/design-rules.md"
+  ],
+  "layoutMap": "images/cover/layout-map.png"
+}

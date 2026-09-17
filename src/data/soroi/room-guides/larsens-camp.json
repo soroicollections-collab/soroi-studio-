@@ -1,0 +1,142 @@
+{
+  "property": "larsens-camp",
+  "propertyName": "Soroi Larsens Camp",
+  "location": "Samburu National Reserve, Kenya",
+  "contact": "+ 254 754 351 908 · reservations@soroi.com · www.soroi.com",
+
+  "brand": {
+    "fonts": { "display": "Cinzel", "body": "Poppins" },
+    "colors": {
+      "parchment": "#F0EBE3",
+      "parchmentMid": "#E8E0D5",
+      "parchmentLine": "#D4C9B8",
+      "parchmentDark": "#B8AA96",
+      "ink": "#2C2C2C",
+      "inkMid": "#4A4035",
+      "taupe": "#766553",
+      "bronze": "#C4A265",
+      "tsavoEarth": "#3D2B1F",
+      "terracotta": "#C08361",
+      "oliveGold": "#C0AD5B",
+      "maraGold": "#C0AD5B",
+      "deepBurgundy": "#790D0D"
+    },
+    "source": "data/rules/design-rules.md — confirmed 2026-06-29"
+  },
+
+  "coverImage": "images/cover/cover-hero.jpg",
+  "dividerImage": "images/cover/divider-starbed.jpg",
+  "dividerPosition": "50% 40%",
+  "logo": "images/cover/larsens-camp-logo.png",
+  "layoutMap": "images/cover/layout-map.png",
+
+  "note": "[Unverified] The fact sheet's property-layout page lists 4 of the 12 Luxury Tents with bed configurations that differ from the king-bed standard given elsewhere in the fact sheet and brochure — Harriers (4) & Swifts (5): 3 single beds; Hornbills (9) & Starlings (10): 1 king + 1 single. Unreconciled between source documents — confirm with Yasin before guest-facing use. See the Luxury Tent page for detail.",
+
+  "accessibilityNote": "Wheelchair-accessible unit: Tent 6 (Jacanas), marked on the property layout map as the camp's Wheelchair Accessible Tent. The fact sheet states camp-wide wheelchair accessibility is available \"with assistance in certain cases\"; no further detail on ramps, bathroom adaptation, or specific in-tent modifications is given in the fact sheet or brochure. [Unverified] specifics — confirm with Yasin before guest-facing accessibility copy. No Family Unit or Deluxe Suite is marked accessible on the property layout map. Source: Soroi Larsens Camp factsheet.pdf (Facilities page & Property Layout page).",
+
+  "glanceColumns": ["Type", "Units", "Bed Configuration", "Sleeps", "Key Features"],
+
+  "roomTypes": [
+    {
+      "slug": "luxury-tent",
+      "name": "Luxury Tent",
+      "unitCount": 12,
+      "unitNames": ["Bulbuls", "Warblers", "Swallows", "Harriers", "Swifts", "Jacanas", "Hornbills", "Starlings", "Sunbirds", "Bateleur", "Herons", "Flycatchers"],
+      "unitNumbers": "1–6, 9–14",
+      "sleeps": "2 adults (standard configuration)",
+      "bedConfig": "1 king-size bed (standard configuration)",
+      "about": "Twelve river-facing Luxury Tents run along the Ewaso Ng'iro River, each named for a bird found in Samburu. In the camp brochure's standard specification, each tent has a king-size bed, en-suite bathroom with indoor shower, bespoke organic bathroom amenities, filtered water, a butler hatch for discreet service, a private terrace with extended veranda and outside seating facing the river, a writing desk and wardrobe, comfortable lounge sofas, minibar and Wi-Fi. [Unverified] The fact sheet's property-layout page separately lists four of these twelve tents with different bed configurations from the standard king-bed description above — Tent 4 (Harriers) and Tent 5 (Swifts) with 3 single beds, and Tent 9 (Hornbills) and Tent 10 (Starlings) with 1 king bed plus 1 single bed — while the fact sheet's own summary table and the brochure both describe all 12 tents as king-bed only. This discrepancy between source documents has not been reconciled; confirm actual bed configuration for these four named tents with Yasin before using in guest-facing copy. Tent 6 (Jacanas) is the camp's wheelchair-accessible tent. The camp is Gold Eco-Rated (Dec 2025 – Nov 2027) and runs on 24-hour solar power.",
+      "accessibility": {
+        "units": [
+          { "name": "Jacanas", "number": "6", "notes": "Wheelchair accessible, per the property layout map. The fact sheet describes camp-wide wheelchair accessibility as available \"with assistance in certain cases\" — further detail on this tent's specific adaptations is not given in source documents. [Unverified] confirm with Yasin before guest-facing accessibility copy." }
+        ]
+      },
+      "features": [
+        "1 king-size bed (standard; see About for 4 named tents with a differing configuration per the fact sheet's property-layout page)",
+        "En-suite bathroom with indoor shower",
+        "Bespoke organic bathroom amenities",
+        "Filtered water",
+        "Butler hatch",
+        "Private, river-facing terrace with extended veranda & outside seating",
+        "Writing desk & wardrobe",
+        "Comfortable lounge sofas",
+        "Minibar",
+        "Wi-Fi"
+      ],
+      "photos": [
+        { "src": "images/luxury-tent/tent-02-bed-wide.jpg", "alt": "Luxury Tent — king-size four-poster bed" },
+        { "src": "images/luxury-tent/tent-01-bed-detail.jpg", "alt": "Luxury Tent — bed detail" },
+        { "src": "images/luxury-tent/tent-03-service.jpg", "alt": "Luxury Tent — in-room service" }
+      ]
+    },
+    {
+      "slug": "family-unit",
+      "name": "Two-Bedroom Family Unit",
+      "unitCount": 2,
+      "unitNames": ["Kingfishers", "Weavers"],
+      "unitNumbers": "7–8",
+      "sleeps": "up to 4 (king bedroom + twin bedroom)",
+      "bedConfig": "1 king-size bed & 2 single (twin) beds, across two en-suite bedrooms",
+      "about": "Two Two-Bedroom Family Units — Kingfishers and Weavers — sit side by side among the camp's river-facing accommodation. Each unit has two separate en-suite bedrooms, one with a king-size bed and one with twin (2 single) beds, each with its own bathroom and shower. A sunken, river-facing terrace seating area joins the two bedrooms, with a shared butler hatch, writing desk and wardrobe, organic bathroom amenities, minibar and Wi-Fi. As with the rest of the camp, units are on the 24-hour solar power system with Wi-Fi throughout.",
+      "accessibility": {
+        "gapNote": "[Unverified] Neither Family Unit is marked as wheelchair-accessible on the property layout map — the map's Wheelchair Accessible Tent icon is placed only at Tent 6 (Jacanas), a Luxury Tent. Confirm with Yasin if an accessible family option exists before stating otherwise in guest-facing copy."
+      },
+      "features": [
+        "Two en-suite bedrooms: 1 king-size bed & twin (2 single) beds",
+        "2 separate bathrooms & showers",
+        "Sunken terrace seating, river-facing",
+        "Butler hatch",
+        "Writing desk & wardrobe",
+        "Organic bathroom amenities",
+        "Minibar",
+        "Wi-Fi"
+      ],
+      "photos": [
+        { "src": "images/family-unit/family-01-exterior.jpg", "alt": "Two-Bedroom Family Unit — exterior among the trees" },
+        { "src": "images/family-unit/family-02-king-bed.jpg", "alt": "Two-Bedroom Family Unit — king bedroom" },
+        { "src": "images/family-unit/family-03-twin-bed.jpg", "alt": "Two-Bedroom Family Unit — twin bedroom" },
+        { "src": "images/family-unit/family-04-verandah.jpg", "alt": "Two-Bedroom Family Unit — outside verandah" },
+        { "src": "images/family-unit/family-05-wardrobe.jpg", "alt": "Two-Bedroom Family Unit — wardrobe" },
+        { "src": "images/family-unit/family-06-bathroom.jpg", "alt": "Two-Bedroom Family Unit — bathroom" }
+      ]
+    },
+    {
+      "slug": "deluxe-suite",
+      "name": "Deluxe Tented Suite",
+      "unitCount": 2,
+      "unitNames": ["Ololokwe", "Desert Rose"],
+      "unitNumbers": "15–16",
+      "sleeps": "2 adults",
+      "bedConfig": "1 king-size bed",
+      "about": "The camp's two Deluxe Tented Suites — Ololokwe and Desert Rose — sit apart from the main tent row, each with its own private entrance and reception area and an exclusive fireplace. A king-size bed, en-suite bathroom, writing desk and wardrobe furnish the suite itself, opening onto a private terrace on each side and a private plunge pool with a private bar. An adjacent elevated tower houses a star bed with outdoor shower — available as an option, subject to setup — for sleeping out under the sky. A dedicated private butler is assigned to each suite for the length of stay, arranging private dining on request; a complimentary private vehicle is offered subject to availability on arrival. Organic bathroom amenities and Wi-Fi are provided as throughout the camp.",
+      "features": [
+        "1 king-size bed, en-suite bathroom",
+        "Private entrance & reception area, exclusive fireplace",
+        "Private plunge pool & private bar",
+        "Private terrace on each side",
+        "Star bed option in an adjacent tower, with outdoor shower",
+        "Private butler service",
+        "Private dining on request",
+        "Complimentary private vehicle — subject to availability on arrival",
+        "Writing desk & wardrobe",
+        "Organic bathroom amenities",
+        "Wi-Fi"
+      ],
+      "photos": [
+        { "src": "images/deluxe-suite/deluxe-06-bed.jpg", "alt": "Deluxe Tented Suite — king-size bed" },
+        { "src": "images/deluxe-suite/deluxe-02-pool.jpg", "alt": "Deluxe Tented Suite — private plunge pool" },
+        { "src": "images/deluxe-suite/deluxe-03-pool-view.jpg", "alt": "Deluxe Tented Suite — plunge pool overlooking the reserve" },
+        { "src": "images/deluxe-suite/deluxe-04-verandah.jpg", "alt": "Deluxe Tented Suite — private verandah" },
+        { "src": "images/deluxe-suite/deluxe-05-wardrobe.jpg", "alt": "Deluxe Tented Suite — wardrobe & safe" },
+        { "src": "images/deluxe-suite/deluxe-01-bathroom.jpg", "alt": "Deluxe Tented Suite — bathroom" }
+      ]
+    }
+  ],
+
+  "sources": [
+    "Soroi Larsens Camp factsheet.pdf (Assets/Documents /Soroi Larsens Camp/)",
+    "Soroi Larsens Camp brochure.pdf (Assets/Documents /Soroi Larsens Camp/)",
+    "data/copy-library/samburu.md",
+    "data/rules/design-rules.md"
+  ]
+}
