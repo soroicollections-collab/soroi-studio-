@@ -18,6 +18,20 @@ const apps: SoroiApp[] = [
     status: "live",
   },
   {
+    name: "Newsletter Studio",
+    description:
+      "Drag-and-drop editor for building on-brand Soroi newsletters, with portal photography built in.",
+    href: "https://media.soroi.com/admin/newsletter-studio",
+    status: "live",
+  },
+  {
+    name: "Gift Voucher Generator",
+    description:
+      "Issue, track and print numbered Soroi gift vouchers for every property, with redemption status.",
+    href: "https://media.soroi.com/admin/vouchers",
+    status: "live",
+  },
+  {
     name: "Quotation Maker",
     description:
       "Generate accurate, on-brand travel quotations across the Soroi Collection portfolio.",
