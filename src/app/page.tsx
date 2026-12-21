@@ -85,6 +85,21 @@ const apps: SoroiApp[] = [
     href: "https://soroi-agreements.vercel.app/",
     status: "live",
   },
+  {
+    name: "Marketing Budget",
+    icon: "/app-icons/marketing-budget.png",
+    description:
+      "The 2027 Soroi Collection marketing budget, planned spend and actuals.",
+    href: "https://marketing-budget-three.vercel.app/",
+    status: "live",
+  },
+  {
+    name: "FAM Trip Requests",
+    icon: "/app-icons/fam-trips.png",
+    description: "2027 familiarisation trip requests for the Soroi Collection.",
+    href: "https://soroi-fam-2027.vercel.app/",
+    status: "live",
+  },
 ];
 
 export default function Home() {
