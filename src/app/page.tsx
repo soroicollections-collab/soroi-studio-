@@ -69,6 +69,22 @@ const apps: SoroiApp[] = [
     href: "https://claude.ai/artifact/XYziL2WmTGUHn5EXSxQJwQ",
     status: "live",
   },
+  {
+    name: "Days Off Tracker",
+    icon: "/app-icons/days-off-tracker.png",
+    description:
+      "Plan and track team leave and days off in the Soroi Leave Planner.",
+    href: "https://daysofftracker.vercel.app/",
+    status: "live",
+  },
+  {
+    name: "Agents' Agreements",
+    icon: "/app-icons/agents-agreements.png",
+    description:
+      "Internal register of special agreements with agents and tour operators.",
+    href: "https://soroi-agreements.vercel.app/",
+    status: "live",
+  },
 ];
 
 export default function Home() {
